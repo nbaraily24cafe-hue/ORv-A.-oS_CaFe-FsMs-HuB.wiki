@@ -1,0 +1,40 @@
+Welcome to the ORv-A.-oS_CaFe-FsMs-HuB 
+THE 5 PILLARS*
+
+*Pillar 1: Operation Excellence* 
+The goal: fast, smooth, zero-chaos service every shift.
+- *SOPs*: Standard recipes, opening/closing checklists, rush-hour station roles
+- *Layout*: Bar flow designed for 2-barista peak. Grinder, espresso, milk, pickup in a triangle
+- *Tech*: POS with modifiers, mobile ordering, and timer on espresso shots
+- *KPI*: Avg ticket time < 3 min, customer wait time < 5 min
+
+*Pillar 2: Quality Control* 
+The goal: same great cup, every single time.
+- *Coffee Standards*: Calibrated grinders 2x daily, shot time 25-30s, milk temp 65°C
+- *QC Checks*: Manager tastes 1 drink per barista per shift. Weekly cupping
+- *Supplier QA*: Only approved beans with roast dates < 14 days. Reject log for bad deliveries
+- *KPI*: Customer complaints < 1%, 4.7+ star reviews, waste due to remake < 2%
+
+*Pillar 3: Store Management + Stock Report*
+The goal: never run out, never over-order.
+- *Inventory System*: Weekly stock take every Sunday. Par levels for beans, milk, cups, syrups
+- *Waste Tracking*: Log spilled shots, expired milk, broken cups daily
+- *Vendor Management*: 2 suppliers per key item. Orders placed Mon/Thu to keep fresh
+- *Reports*: COGS report, usage vs sales variance, shrinkage report
+- *KPI*: Inventory variance < 3%, food/bev cost 28-32%, stockouts = 0
+
+*Pillar 4: Barista Training*
+The goal: skilled, consistent team that stays.
+- *Onboarding*: 2-week program. Week 1: espresso, milk, cleaning. Week 2: customer service + POS
+- *Ongoing*: Monthly latte art, new drink, and QC training. Certification levels: Barista I, II, Lead
+- *Culture*: Clear roles, tip pooling, and performance reviews every 90 days
+- *KPI*: Training completion 100%, staff turnover < 40%/year, mystery shop score 90+
+
+*Pillar 5: Financial Ideals*
+The goal: profitable, not just busy.
+- *Pricing*: Target 70% gross margin on drinks. Bundle food + drink to raise ticket
+- *Cost Control*: Labor 25-30%, COGS 28-32%. Daily sales vs labor report
+- *Revenue Streams*: Dine-in, takeaway, catering, retail beans, subscription
+- *Tracking*: Weekly P&L, cash flow forecast, break-even dashboard
+- *KPI*: Net profit margin 12-18%, break-even in 12-18 months
+
